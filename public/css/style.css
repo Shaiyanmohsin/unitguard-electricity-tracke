@@ -1,0 +1,59 @@
+:root {
+    color-scheme: light;
+    --ink: #18332f;
+    --muted: #61736d;
+    --green: #18785e;
+    --green-dark: #105b48;
+    --mint: #eaf5ef;
+    --paper: #fbfdf9;
+    --line: #dce9e1;
+    font-family: Arial, Helvetica, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); }
+a { color: inherit; text-decoration: none; }
+.site-header { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 0 7%; background: #fff; border-bottom: 1px solid var(--line); }
+.brand { display: inline-flex; align-items: center; gap: 10px; font-size: 1.25rem; font-weight: 800; }
+.brand-mark { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 11px; background: var(--green); color: white; }
+nav { display: flex; gap: 28px; color: var(--muted); font-size: .95rem; }
+nav a:hover { color: var(--green); }
+.hero { display: grid; grid-template-columns: 1.05fr .95fr; align-items: center; gap: 48px; padding: 76px 9%; background: linear-gradient(120deg, #f0f8f2, #fff); }
+.eyebrow { color: var(--green); font-size: .75rem; font-weight: 800; letter-spacing: .15em; }
+h1 { max-width: 650px; margin: 14px 0; font-size: clamp(2.5rem, 5vw, 4.5rem); line-height: 1.06; letter-spacing: -.05em; }
+h1 span { color: var(--green); }
+.hero-description, .section-heading > p:last-child { color: var(--muted); line-height: 1.7; }
+.hero-description { max-width: 540px; margin-bottom: 30px; }
+.primary-link, .primary-button { display: inline-flex; justify-content: center; align-items: center; border: 0; border-radius: 9px; padding: 13px 20px; background: var(--green); color: white; font-weight: 700; cursor: pointer; }
+.primary-link:hover, .primary-button:hover { background: var(--green-dark); }
+.hero-art { max-width: 540px; justify-self: end; }
+.hero-art img { display: block; width: 100%; height: auto; }
+.section { padding: 76px 9%; }
+.section-heading { max-width: 650px; margin: 0 auto 34px; text-align: center; }
+h2 { margin: 8px 0; font-size: clamp(1.8rem, 3vw, 2.6rem); letter-spacing: -.035em; }
+.calculator-card { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; max-width: 900px; margin: auto; padding: 30px; border: 1px solid var(--line); border-radius: 18px; background: #fff; box-shadow: 0 18px 50px rgba(28, 73, 54, .07); }
+form { display: flex; flex-direction: column; gap: 10px; }
+label { margin-top: 7px; font-size: .9rem; font-weight: 700; }
+input, textarea { width: 100%; padding: 13px 14px; border: 1px solid #cbdcd1; border-radius: 8px; background: #fff; color: var(--ink); font: inherit; }
+input:focus, textarea:focus { outline: 3px solid #d6eee1; border-color: var(--green); }
+.result-panel { display: flex; flex-direction: column; justify-content: center; padding: 28px; border-radius: 14px; background: var(--mint); }
+.result-panel span, .result-panel p { color: var(--muted); }
+.result-panel strong { margin: 10px 0; color: var(--green-dark); font-size: clamp(2rem, 4vw, 3rem); }
+.note { font-size: .8rem; line-height: 1.6; }
+.tips-section { background: #f2f8f3; }
+.tip-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; max-width: 1050px; margin: auto; }
+.tip-card { padding: 25px; border: 1px solid var(--line); border-radius: 14px; background: #fff; }
+.tip-card span { color: var(--green); font-weight: 800; }
+.tip-card p { color: var(--muted); line-height: 1.6; }
+.contact-form { max-width: 600px; margin: auto; padding: 28px; border: 1px solid var(--line); border-radius: 16px; background: #fff; }
+.form-status { min-height: 24px; color: var(--green-dark); }
+footer { display: flex; justify-content: space-between; gap: 20px; padding: 28px 9%; background: #eaf5ef; color: var(--muted); }
+@media (max-width: 760px) {
+    .site-header { align-items: flex-start; flex-direction: column; padding: 18px 6%; }
+    nav { flex-wrap: wrap; gap: 16px; }
+    .hero, .calculator-card { grid-template-columns: 1fr; padding: 48px 6%; }
+    .hero-art { justify-self: center; }
+    .section { padding: 56px 6%; }
+    .tip-grid { grid-template-columns: 1fr; }
+    footer { flex-direction: column; padding: 24px 6%; }
+}
